@@ -65,15 +65,6 @@ I'm interested in **Software Engineering** and **Quality Assurance**, and I enjo
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thanythanyathon-jpg&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanythanyathon-jpg&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
----
-
 ## 📫 Let's Connect
 
 - 🌐 Portfolio: [thanythanyathon-jpg.github.io](https://thanythanyathon-jpg.github.io/)
